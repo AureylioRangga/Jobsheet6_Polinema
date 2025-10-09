@@ -43,6 +43,42 @@ public class CaseMethod1 {
             double akhir1 = (tugas1 * 0.3) + (uts1 * 0.3) + (uas1 * 0.4);
             double akhir2 = (tugas2 * 0.3) + (uts2 * 0.3) + (uas2 * 0.4);
 
+         //  Konversi Nilai ke Huruf dan Status 
+        if (akhir1 >= 80) {
+            hasilHuruf1 = "A";
+            keterangan1 = "LULUS";
+        } else if (akhir1 >= 70) {
+            hasilHuruf1 = "B";
+            keterangan1 = "LULUS";
+        } else if (akhir1 >= 60) {
+            hasilHuruf1 = "C";
+            keterangan1 = "LULUS";
+        } else if (akhir1 >= 50) {
+            hasilHuruf1 = "D";
+            keterangan1 = "TIDAK LULUS";
+        } else {
+            hasilHuruf1 = "E";
+            keterangan1 = "TIDAK LULUS";
+        }
+
+        if (akhir2 >= 80) {
+            hasilHuruf2 = "A";
+            keterangan2 = "LULUS";
+        } else if (akhir2 >= 70) {
+            hasilHuruf2 = "B";
+            keterangan2 = "LULUS";
+        } else if (akhir2 >= 60) {
+            hasilHuruf2 = "C";
+            keterangan2 = "LULUS";
+        } else if (akhir2 >= 50) {
+            hasilHuruf2 = "D";
+            keterangan2 = "TIDAK LULUS";
+        } else {
+            hasilHuruf2 = "E";
+            keterangan2 = "TIDAK LULUS";
+        }
+
+
 
         
     }
