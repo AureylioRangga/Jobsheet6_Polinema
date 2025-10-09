@@ -15,6 +15,30 @@ public class CaseMethod1 {
             System.out.print("Masukkan NIM Mahasiswa  : ");
             String nim = input.nextLine();
 
+         // Input nilai UTS, UAS Mata Kuliah 1 
+            System.out.println("\n--- Mata Kuliah 1 : Algoritma dan Pemrograman ---");
+           
+            System.out.print("Masukkan Nilai UTS   : ");
+            int uts1 = input.nextInt();
+
+            System.out.print("Masukkan Nilai UAS   : ");
+            int uas1 = input.nextInt();
+
+            System.out.print("Masukkan Nilai Tugas : ");
+            int tugas1 = input.nextInt();
+
+        // Input nilai UTS, UAS Mata Kuliah 2
+            System.out.println("\n--- Mata Kuliah 2 : Struktur Data ---");
+           
+            System.out.print("Masukkan Nilai UTS   : ");
+            int uts2 = input.nextInt();
+            
+            System.out.print("Masukkan Nilai UAS   : ");
+            int uas2 = input.nextInt();
+
+            System.out.print("Masukkan Nilai Tugas : ");
+            int tugas2 = input.nextInt();
+
         
     }
 }
