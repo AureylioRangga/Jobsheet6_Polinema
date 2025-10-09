@@ -38,6 +38,12 @@ public class CaseMethod1 {
 
             System.out.print("Masukkan Nilai Tugas : ");
             int tugas2 = masukan.nextInt();
+
+        //  Hitung Nilai Akhir
+            double akhir1 = (tugas1 * 0.3) + (uts1 * 0.3) + (uas1 * 0.4);
+            double akhir2 = (tugas2 * 0.3) + (uts2 * 0.3) + (uas2 * 0.4);
+
+
         
     }
 }
