@@ -77,6 +77,20 @@ public class CaseMethod1 {
             hasilHuruf2 = "E";
             keterangan2 = "TIDAK LULUS";
         }
+
+        // Hitung Status Semester (Nested If)
+            double rataRataSemester = (akhir1 + akhir2) / 2;
+            String statusSemester;
+
+            if (keterangan1.equals("LULUS") && keterangan2 .equals("LULUS")) {
+            if (rataRataSemester >= 70) {
+                statusSemester = "LULUS";
+            } else {
+                statusSemester = "TIDAK LULUS";
+            }
+            } else {
+            statusSemester = "TIDAK LULUS";
+            }
             
 
     }
