@@ -91,6 +91,21 @@ public class CaseMethod1 {
             } else {
             statusSemester = "TIDAK LULUS";
             }
+
+         //  Menampilkan laporan hasil penilaian mahasiswa
+            System.out.println("\n=========== HASIL PENILAIAN AKADEMIK ===========");
+            System.out.println("Nama Mahasiswa : " + nama);
+            System.out.println("NIM  Mahasiswa : " + nim);
+
+            System.out.println("------------------------------------------------------------------------------------------");
+            System.out.println("Mata Kuliah\t\tUTS\tUAS\tTUGAS\tNILAI AKHIR\tNILAI HURUF\tSTATUS");
+            System.out.println("------------------------------------------------------------------------------------------");
+            System.out.println("Algoritma Pemrograman\t" + uts1 + "\t" + uas1 + "\t" + tugas1 + "\t" + akhir1 + "\t\t" + hasilHuruf1 + "\t\t" + keterangan1);
+            System.out.println("Struktur Data\t\t" + uts2 + "\t" + uas2 + "\t" + tugas2 + "\t" + akhir2 + "\t\t" + hasilHuruf2 + "\t\t" + keterangan2);
+            System.out.println("\t");
+            System.out.println("Rata-rata Semester : " + rataRataSemester);
+            System.out.println("Status Semester : " + statusSemester);
+
             
 
     }
